@@ -3,8 +3,9 @@
   I’m Louise, currently in my <b>final year</b> of <b>Creative Engineering</b> at 
   <b><a href="https://ingenieur-imac.fr/">IMAC – ESIEE</a></b>.
   <br>
-  I have a background in <b>Computer Science</b> from an IUT in Paris, followed by 
-  <b>Interactive Web Development</b> at <b>Gobelins Paris</b>.
+  I have a background in <b>Computer Science</b> from the 
+  <a href="https://iutparis-seine.u-paris.fr/">IUT of Paris</a>, followed by 
+  <b>Interactive Web Development</b> at Gobelins Paris.
   I now focus on <b>Web Development</b> with a strong interest in <b>React</b>.
   <br><br>
   Welcome to my profile ✨<br>
