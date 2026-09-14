@@ -1,12 +1,10 @@
 <p align="center">
   Hi! <br><br>
-  I’m Louise, currently in my <b>final year</b> of <b>Creative Engineering</b> at 
-  <b><a href="https://ingenieur-imac.fr/">IMAC – ESIEE</a></b>.
+  I’m Louise, currently in my <b>final year</b> of Master's Degree in <b>Digital Creation</b> at 
+  <b><a href="https://odf.univ-spn.fr/fr/offre-de-formation/master-lmd-XB/master-mention-creation-numerique-parcours-design-d-interface-multimedia-et-internet-en-apprentissage-CI5DIM2_116.html">Sorbonne Paris</a></b>.
   <br>
-  I have a background in <b>Computer Science</b> from the 
-  <a href="https://iutparis-seine.u-paris.fr/">IUT of Paris</a>, followed by 
-  <b>Interactive Web Development</b> at Gobelins Paris.
-  I now focus on <b>Web Development</b> with a strong interest in <b>React</b>.
+  I have a background in <b>Interactive Web Development</b> at Gobelins Paris followed by a degree in Creative Engineering at 
+  <b><a href="https://ingenieur-imac.fr/">IMAC – ESIEE</a></b>. I now focus on <b>Web Development</b> with a strong interest in <b>React</b>.
   <br><br>
   Welcome to my profile ✨<br>
   You can check out my work 
