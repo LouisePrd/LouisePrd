@@ -1,6 +1,6 @@
-### Bonjour ! I’m Louise ✨
-
 <img align="right" width="180" src="https://user-images.githubusercontent.com/77757761/212425315-b9ae8e7d-c20a-4b7d-bd12-d83eefbf6fb2.gif" alt="">
+
+### Bonjour ! I’m Louise ✨
 
 I’m a **full-stack developer** who cares a lot about how things look and feel. I like building an interface from the database to the last hover effect, and my favorite projects are the ones where code and design go hand in hand (bonus points if there are pigeons 🐦).
 
