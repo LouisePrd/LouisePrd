@@ -35,7 +35,7 @@ You can see my work on [my portfolio](https://louise-prd.netlify.app/) and reach
       <br><sub>Next.js, Firebase</sub>
     </td>
     <td width="25%" valign="top">
-      <a href="https://louise-prd.netlify.app/"><img width="100%" src="https://raw.githubusercontent.com/LouisePrd/Online-Porfolio/main/public/imgs/projects/logyze/thumbnail.webp" alt="Logyze 3D tower of AI agents"></a>
+      <a href="https://louise-prd.netlify.app/projects/logyze/"><img width="100%" src="https://raw.githubusercontent.com/LouisePrd/Online-Porfolio/main/public/imgs/projects/logyze/thumbnail.webp" alt="Logyze 3D tower of AI agents"></a>
       <br><b><a href="https://louise-prd.netlify.app/">Logyze</a></b>
       <br>Financial AI agents at work, live, inside a 3D tower.
       <br><sub>React, TypeScript, React Three Fiber</sub>
