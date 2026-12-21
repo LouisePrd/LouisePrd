@@ -29,7 +29,7 @@ You can see my work on [my portfolio](https://louise-prd.netlify.app/) and reach
 <table>
   <tr>
     <td width="25%" valign="top">
-      <a href="https://architech-webapp.netlify.app/"><img width="100%" src="https://raw.githubusercontent.com/LouisePrd/Online-Porfolio/main/public/imgs/projects/architech/mockup-hand.png" alt="Architech app shown on a phone"></a>
+      <a href="https://louise-prd.netlify.app/projects/architech"><img width="100%" src="https://raw.githubusercontent.com/LouisePrd/Online-Porfolio/main/public/imgs/projects/architech/mockup-hand.png" alt="Architech app shown on a phone"></a>
       <br><b><a href="https://architech-webapp.netlify.app/">Architech</a></b>
       <br>A SaaS helping architects produce technical diagnostic reports.
       <br><sub>Next.js, Firebase</sub>
@@ -47,7 +47,7 @@ You can see my work on [my portfolio](https://louise-prd.netlify.app/) and reach
       <br><sub>Three.js, Boids, Genetic algorithms</sub>
     </td>
     <td width="25%" valign="top">
-      <a href="https://github.com/REG-RD"><img width="100%" src="https://raw.githubusercontent.com/LouisePrd/Online-Porfolio/main/public/imgs/projects/regard/regard-overview.webp" alt="Regard app screens"></a>
+      <a href="https://louise-prd.netlify.app/projects/regard"><img width="100%" src="https://raw.githubusercontent.com/LouisePrd/Online-Porfolio/main/public/imgs/projects/regard/regard-overview.webp" alt="Regard app screens"></a>
       <br><b><a href="https://github.com/REG-RD">Regard</a></b>
       <br>A mobile app showing, through generative art, how your loved ones see you.
       <br><sub>Unity, C#, Blender</sub>
