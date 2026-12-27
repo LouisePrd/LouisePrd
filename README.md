@@ -6,7 +6,7 @@ I'm a **full-stack engineer** who cares about design. I build features end to en
 
 Right now I’m a **Digital Technical Project Officer** in work-study at **TV5MONDE**, where I lead an SSO rollout and a critical data migration, with some development along the way. In parallel, I’m finishing my Master’s in Interface Design at [Sorbonne Paris Nord](https://odf.univ-spn.fr/fr/offre-de-formation/master-lmd-XB/master-mention-creation-numerique-parcours-design-d-interface-multimedia-et-internet-en-apprentissage-CI5DIM2_116.html). Before that, I studied web development at Gobelins, then became an engineer at [IMAC](https://ingenieur-imac.fr/), where code and design finally got to meet.
 
-🔎 **I’m looking for a full-time job (CDI) as a developer, product owner or web project manager, starting August 2027.**
+🔎 **I’m looking for a full-time job (CDI) as a developer, product owner or web project manager, starting September 2027.**
 
 You can see my work on [my portfolio](https://louise-prd.netlify.app/) and reach me on [LinkedIn](https://www.linkedin.com/in/louise-peridy/).
 
