@@ -41,7 +41,7 @@ You can see my work on [my portfolio](https://louise-prd.netlify.app/) and reach
       <br><sub>React, TypeScript, React Three Fiber</sub>
     </td>
     <td width="25%" valign="top">
-      <a href="https://piageon.netlify.app/"><img width="100%" src="https://raw.githubusercontent.com/LouisePrd/Online-Porfolio/main/public/imgs/projects/piageon/preview.webp" alt="Piageon low-poly island"></a>
+      <a href="https://louise-prd.netlify.app/projects/piageon"><img width="100%" src="https://raw.githubusercontent.com/LouisePrd/Online-Porfolio/main/public/imgs/projects/piageon/preview.webp" alt="Piageon low-poly island"></a>
       <br><b><a href="https://piageon.netlify.app/">Piageon</a></b>
       <br>A 3D ecosystem where autonomous pigeons evolve and clash.
       <br><sub>Three.js, Boids, Genetic algorithms</sub>
