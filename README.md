@@ -4,7 +4,8 @@
 
 I'm a **full-stack engineer** who cares about design. I build features end to end, from the schema to the CSS, and I do my best work on projects where code and design meet.
 
-Right now I’m a **Digital Technical Project Officer** in work-study at **TV5MONDE**, where I lead an SSO rollout and a critical data migration, with some development along the way. In parallel, I’m finishing my Master’s in Interface Design at [Sorbonne Paris Nord](https://odf.univ-spn.fr/fr/offre-de-formation/master-lmd-XB/master-mention-creation-numerique-parcours-design-d-interface-multimedia-et-internet-en-apprentissage-CI5DIM2_116.html). Before that, I studied web development at Gobelins, then became an engineer at [IMAC](https://ingenieur-imac.fr/), where code and design finally got to meet.
+Right now I’m a **Digital Technical Project Officer** in work-study at **TV5MONDE**, where I lead an SSO rollout and a critical data migration, with some web development along the way. At the same time, I’m finishing a Master’s in Interface Design at [Sorbonne Paris Nord](https://odf.univ-spn.fr/fr/offre-de-formation/master-lmd-XB/master-mention-creation-numerique-parcours-design-d-interface-multimedia-et-internet-en-apprentissage-CI5DIM2_116.html). 
+Before that, I studied web development at Gobelins, then became an engineer at [IMAC](https://ingenieur-imac.fr/).
 
 🔎 **I’m looking for a full-time job (CDI) as a developer, product owner or web project manager, starting September 2027.**
 
